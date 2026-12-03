@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "351090283982",
+    "project_id": "marvel-ae8c3",
+    "storage_bucket": "marvel-ae8c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351090283982:android:ca4fc2e29318d62d68879f",
+        "android_client_info": {
+          "package_name": "com.marvel.khata"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPq43zM1h0HtE0tEAJvAv_uSq7sqKe8Z8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
