@@ -2,17 +2,10 @@ name: MARVEL Android APK
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: read
 
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout Source
         uses: actions/checkout@v4
@@ -20,22 +13,16 @@ jobs:
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
-          distribution: temurin
+          distribution: 'temurin'
           java-version: '17'
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
-
-      - name: Install Android SDK
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
-
-      - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.9'
+          accept_sdk_licenses: true
 
       - name: Build MARVEL APK
-        run: gradle --no-daemon assembleDebug
+        run: ./gradlew assembleDebug
 
       - name: Upload MARVEL APK
         uses: actions/upload-artifact@v4
